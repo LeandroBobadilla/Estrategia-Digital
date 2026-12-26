@@ -18,7 +18,7 @@
       padding: 20px;
     }
     h1, h2 {
-      color: #006994; /* azul marino para diferenciar */
+      color: #006994;
     }
     .bloque-compra {
       border: 2px solid #006994;
@@ -43,15 +43,6 @@
     .btn-local {
       background-color: #006994;
       color: white;
-    }
-    .btn-hotmart {
-      background-color: #FF6A00;
-      color: #fff;
-      border: none;
-      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
-    }
-    .btn-hotmart:hover {
-      background-color: #E55A00;
     }
     .btn-whatsapp {
       background-color: #25d366;
@@ -108,29 +99,13 @@
     <p>La guía definitiva para crear paquetes de turismo costero premium con mínima inversión inicial.</p>
 
     <div class="bloque-compra">
-      <h2>Precio: USD $25.00 (≈ S/. 89.00 Soles)</h2>
+      <h2>Precio: USD $8.00 (≈ S/. 28.00 Soles)</h2>
       <a href="#pago-local" class="btn btn-local">Pagar con Yape o Plin</a>
-
-      <!-- Botón Hotmart integrado -->
-      <script type="text/javascript">
-        function importHotmart(){ 
-          var imported = document.createElement('script'); 
-          imported.src = 'https://static.hotmart.com/checkout/widget.min.js'; 
-          document.head.appendChild(imported); 
-          var link = document.createElement('link'); 
-          link.rel = 'stylesheet'; 
-          link.type = 'text/css'; 
-          link.href = 'https://static.hotmart.com/css/hotmart-fb.min.css'; 
-          document.head.appendChild(link); 
-        } 
-        importHotmart(); 
-      </script>
-
-      <a onclick="return false;" 
-         href="https://pay.hotmart.com/R103927442J?checkoutMode=2" 
-         class="hotmart-fb hotmart__button-checkout btn btn-hotmart">
-         🛒 Comprar por Hotmart
-      </a>
+      <p style="margin-top:15px; font-size:0.9em; color:#555;">
+        ✔ Pago directo y seguro por Yape o Plin<br>
+        ✔ Acceso inmediato al ebook<br>
+        ✔ Soporte directo del autor
+      </p>
     </div>
 
     <!-- 🎥 Video promocional -->
@@ -163,11 +138,11 @@
     </ul>
 
     <h2 id="pago-local">✅ Pago local con Yape/Plin</h2>
-    <p>1. Transfiere S/. 89.00 al número:</p>
+    <p>1. Transfiere S/. 28.00 al número:</p>
     <p><strong>📲 +51 971 446 653</strong></p>
     <img src="../qr-yape-miguel.jpg" alt="Código QR Yape Miguel Leandro" class="qr-yape">
     <p>2. Envía el comprobante y tu correo por WhatsApp:</p>
-    <a href="https://wa.me/51971446653?text=Hola%2C%20acabo%20de%20pagar%20El%20Método%20Costa%20Viva%20S%2F.%2090.00.%20Mi%20correo%20es%3A%20%5BAQUÍ%20MI%20CORREO%5D" class="btn btn-whatsapp" target="_blank">Enviar por WhatsApp</a>
+    <a href="https://wa.me/51971446653?text=Hola%2C%20acabo%20de%20pagar%20El%20M%C3%A9todo%20Costa%20Viva%20S%2F.%2028.00.%20Mi%20correo%20es%3A%20%5BAQU%C3%8D%20MI%20CORREO%5D" class="btn btn-whatsapp" target="_blank">Enviar por WhatsApp</a>
     <p>3. Recibe tu guía en menos de 15 minutos (horario de atención: 8:00 a.m. – 10:00 p.m.).</p>
 
     <div class="retorno">
